@@ -1,0 +1,82 @@
+body {
+  background-color: #f1f5f9;
+  font-family: "Poppins", sans-serif;
+}
+
+.container {
+  margin: 100px auto;
+  width: 400px;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+h1 {
+  color: #2563eb;
+  margin-bottom: 20px;
+}
+
+.todo-input {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.todo-input input {
+  width: 70%;
+  padding: 10px;
+  border: 2px solid #93c5fd;
+  border-radius: 8px;
+  outline: none;
+  font-size: 16px;
+}
+
+.todo-input button {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  margin-left: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.todo-input button:hover {
+  background-color: #1e3a8a;
+}
+
+.todo-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.todo-list li {
+  background-color: #f3f4f6;
+  padding: 10px 15px;
+  margin: 8px 0;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 16px;
+  transition: transform 0.2s;
+}
+
+.todo-list li:hover {
+  transform: scale(1.03);
+}
+
+.todo-list button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.empty {
+  color: #6b7280;
+  font-style: italic;
+}
